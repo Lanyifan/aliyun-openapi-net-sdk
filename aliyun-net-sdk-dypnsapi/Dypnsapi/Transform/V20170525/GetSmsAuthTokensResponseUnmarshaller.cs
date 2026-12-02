@@ -31,16 +31,16 @@ namespace Aliyun.Acs.Dypnsapi.Transform.V20170525
 			GetSmsAuthTokensResponse getSmsAuthTokensResponse = new GetSmsAuthTokensResponse();
 
 			getSmsAuthTokensResponse.HttpResponse = _ctx.HttpResponse;
-			getSmsAuthTokensResponse.Code = _ctx.StringValue("GetSmsAuthTokens.Code");
 			getSmsAuthTokensResponse.Message = _ctx.StringValue("GetSmsAuthTokens.Message");
 			getSmsAuthTokensResponse.RequestId = _ctx.StringValue("GetSmsAuthTokens.RequestId");
+			getSmsAuthTokensResponse.Code = _ctx.StringValue("GetSmsAuthTokens.Code");
 
 			GetSmsAuthTokensResponse.GetSmsAuthTokens_Data data = new GetSmsAuthTokensResponse.GetSmsAuthTokens_Data();
-			data.BizToken = _ctx.StringValue("GetSmsAuthTokens.Data.BizToken");
-			data.StsAccessKeySecret = _ctx.StringValue("GetSmsAuthTokens.Data.StsAccessKeySecret");
 			data.StsAccessKeyId = _ctx.StringValue("GetSmsAuthTokens.Data.StsAccessKeyId");
-			data.ExpireTime = _ctx.LongValue("GetSmsAuthTokens.Data.ExpireTime");
 			data.StsToken = _ctx.StringValue("GetSmsAuthTokens.Data.StsToken");
+			data.BizToken = _ctx.StringValue("GetSmsAuthTokens.Data.BizToken");
+			data.ExpireTime = _ctx.LongValue("GetSmsAuthTokens.Data.ExpireTime");
+			data.StsAccessKeySecret = _ctx.StringValue("GetSmsAuthTokens.Data.StsAccessKeySecret");
 			getSmsAuthTokensResponse.Data = data;
         
 			return getSmsAuthTokensResponse;

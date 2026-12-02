@@ -30,7 +30,7 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
     public class VerifyWithFusionAuthTokenRequest : RpcAcsRequest<VerifyWithFusionAuthTokenResponse>
     {
         public VerifyWithFusionAuthTokenRequest()
-            : base("Dypnsapi", "2017-05-25", "VerifyWithFusionAuthToken", "dypnsapi", "openAPI")
+            : base("Dypnsapi", "2017-05-25", "VerifyWithFusionAuthToken", "PhoneNumberVerificationService", "openAPI")
         {
             if (this.GetType().GetProperty("ProductEndpointMap") != null && this.GetType().GetProperty("ProductEndpointType") != null)
             {

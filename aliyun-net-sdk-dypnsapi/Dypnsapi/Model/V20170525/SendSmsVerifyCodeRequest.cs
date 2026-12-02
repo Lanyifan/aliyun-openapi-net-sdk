@@ -30,7 +30,7 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
     public class SendSmsVerifyCodeRequest : RpcAcsRequest<SendSmsVerifyCodeResponse>
     {
         public SendSmsVerifyCodeRequest()
-            : base("Dypnsapi", "2017-05-25", "SendSmsVerifyCode", "dypnsapi", "openAPI")
+            : base("Dypnsapi", "2017-05-25", "SendSmsVerifyCode", "PhoneNumberVerificationService", "openAPI")
         {
             if (this.GetType().GetProperty("ProductEndpointMap") != null && this.GetType().GetProperty("ProductEndpointType") != null)
             {

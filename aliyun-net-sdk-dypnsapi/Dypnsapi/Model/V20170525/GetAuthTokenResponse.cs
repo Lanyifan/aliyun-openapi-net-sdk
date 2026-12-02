@@ -25,25 +25,13 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 	public class GetAuthTokenResponse : AcsResponse
 	{
 
-		private string code;
-
 		private string message;
 
 		private string requestId;
 
-		private GetAuthToken_TokenInfo tokenInfo;
+		private string code;
 
-		public string Code
-		{
-			get
-			{
-				return code;
-			}
-			set	
-			{
-				code = value;
-			}
-		}
+		private GetAuthToken_TokenInfo tokenInfo;
 
 		public string Message
 		{
@@ -69,6 +57,18 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 			}
 		}
 
+		public string Code
+		{
+			get
+			{
+				return code;
+			}
+			set	
+			{
+				code = value;
+			}
+		}
+
 		public GetAuthToken_TokenInfo TokenInfo
 		{
 			get
@@ -84,21 +84,9 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 		public class GetAuthToken_TokenInfo
 		{
 
-			private string accessToken;
-
 			private string jwtToken;
 
-			public string AccessToken
-			{
-				get
-				{
-					return accessToken;
-				}
-				set	
-				{
-					accessToken = value;
-				}
-			}
+			private string accessToken;
 
 			public string JwtToken
 			{
@@ -109,6 +97,18 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 				set	
 				{
 					jwtToken = value;
+				}
+			}
+
+			public string AccessToken
+			{
+				get
+				{
+					return accessToken;
+				}
+				set	
+				{
+					accessToken = value;
 				}
 			}
 		}

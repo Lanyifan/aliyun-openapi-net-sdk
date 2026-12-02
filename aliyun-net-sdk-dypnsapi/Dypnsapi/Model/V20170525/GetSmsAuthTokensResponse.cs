@@ -25,25 +25,13 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 	public class GetSmsAuthTokensResponse : AcsResponse
 	{
 
-		private string code;
-
 		private string message;
 
 		private string requestId;
 
-		private GetSmsAuthTokens_Data data;
+		private string code;
 
-		public string Code
-		{
-			get
-			{
-				return code;
-			}
-			set	
-			{
-				code = value;
-			}
-		}
+		private GetSmsAuthTokens_Data data;
 
 		public string Message
 		{
@@ -69,6 +57,18 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 			}
 		}
 
+		public string Code
+		{
+			get
+			{
+				return code;
+			}
+			set	
+			{
+				code = value;
+			}
+		}
+
 		public GetSmsAuthTokens_Data Data
 		{
 			get
@@ -84,39 +84,15 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 		public class GetSmsAuthTokens_Data
 		{
 
-			private string bizToken;
-
-			private string stsAccessKeySecret;
-
 			private string stsAccessKeyId;
-
-			private long? expireTime;
 
 			private string stsToken;
 
-			public string BizToken
-			{
-				get
-				{
-					return bizToken;
-				}
-				set	
-				{
-					bizToken = value;
-				}
-			}
+			private string bizToken;
 
-			public string StsAccessKeySecret
-			{
-				get
-				{
-					return stsAccessKeySecret;
-				}
-				set	
-				{
-					stsAccessKeySecret = value;
-				}
-			}
+			private long? expireTime;
+
+			private string stsAccessKeySecret;
 
 			public string StsAccessKeyId
 			{
@@ -127,6 +103,30 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 				set	
 				{
 					stsAccessKeyId = value;
+				}
+			}
+
+			public string StsToken
+			{
+				get
+				{
+					return stsToken;
+				}
+				set	
+				{
+					stsToken = value;
+				}
+			}
+
+			public string BizToken
+			{
+				get
+				{
+					return bizToken;
+				}
+				set	
+				{
+					bizToken = value;
 				}
 			}
 
@@ -142,15 +142,15 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 				}
 			}
 
-			public string StsToken
+			public string StsAccessKeySecret
 			{
 				get
 				{
-					return stsToken;
+					return stsAccessKeySecret;
 				}
 				set	
 				{
-					stsToken = value;
+					stsAccessKeySecret = value;
 				}
 			}
 		}

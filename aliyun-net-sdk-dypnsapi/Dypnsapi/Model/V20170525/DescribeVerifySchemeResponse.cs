@@ -25,25 +25,13 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 	public class DescribeVerifySchemeResponse : AcsResponse
 	{
 
-		private string code;
-
 		private string message;
 
 		private string requestId;
 
-		private DescribeVerifyScheme_SchemeQueryResultDTO schemeQueryResultDTO;
+		private string code;
 
-		public string Code
-		{
-			get
-			{
-				return code;
-			}
-			set	
-			{
-				code = value;
-			}
-		}
+		private DescribeVerifyScheme_SchemeQueryResultDTO schemeQueryResultDTO;
 
 		public string Message
 		{
@@ -66,6 +54,18 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 			set	
 			{
 				requestId = value;
+			}
+		}
+
+		public string Code
+		{
+			get
+			{
+				return code;
+			}
+			set	
+			{
+				code = value;
 			}
 		}
 

@@ -31,9 +31,9 @@ namespace Aliyun.Acs.Dypnsapi.Transform.V20170525
 			GetAuthorizationUrlResponse getAuthorizationUrlResponse = new GetAuthorizationUrlResponse();
 
 			getAuthorizationUrlResponse.HttpResponse = _ctx.HttpResponse;
-			getAuthorizationUrlResponse.Code = _ctx.StringValue("GetAuthorizationUrl.Code");
 			getAuthorizationUrlResponse.Message = _ctx.StringValue("GetAuthorizationUrl.Message");
 			getAuthorizationUrlResponse.RequestId = _ctx.StringValue("GetAuthorizationUrl.RequestId");
+			getAuthorizationUrlResponse.Code = _ctx.StringValue("GetAuthorizationUrl.Code");
 
 			GetAuthorizationUrlResponse.GetAuthorizationUrl_Data data = new GetAuthorizationUrlResponse.GetAuthorizationUrl_Data();
 			data.AuthorizationUrl = _ctx.StringValue("GetAuthorizationUrl.Data.AuthorizationUrl");

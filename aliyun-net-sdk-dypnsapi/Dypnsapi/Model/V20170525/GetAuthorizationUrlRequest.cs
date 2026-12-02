@@ -30,7 +30,7 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
     public class GetAuthorizationUrlRequest : RpcAcsRequest<GetAuthorizationUrlResponse>
     {
         public GetAuthorizationUrlRequest()
-            : base("Dypnsapi", "2017-05-25", "GetAuthorizationUrl", "dypnsapi", "openAPI")
+            : base("Dypnsapi", "2017-05-25", "GetAuthorizationUrl", "PhoneNumberVerificationService", "openAPI")
         {
             if (this.GetType().GetProperty("ProductEndpointMap") != null && this.GetType().GetProperty("ProductEndpointType") != null)
             {

@@ -30,7 +30,7 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
     public class QueryGateVerifyBillingPublicRequest : RpcAcsRequest<QueryGateVerifyBillingPublicResponse>
     {
         public QueryGateVerifyBillingPublicRequest()
-            : base("Dypnsapi", "2017-05-25", "QueryGateVerifyBillingPublic", "dypnsapi", "openAPI")
+            : base("Dypnsapi", "2017-05-25", "QueryGateVerifyBillingPublic", "PhoneNumberVerificationService", "openAPI")
         {
             if (this.GetType().GetProperty("ProductEndpointMap") != null && this.GetType().GetProperty("ProductEndpointType") != null)
             {

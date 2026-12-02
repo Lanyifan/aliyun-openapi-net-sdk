@@ -31,9 +31,9 @@ namespace Aliyun.Acs.Dypnsapi.Transform.V20170525
 			QueryGateVerifyBillingPublicResponse queryGateVerifyBillingPublicResponse = new QueryGateVerifyBillingPublicResponse();
 
 			queryGateVerifyBillingPublicResponse.HttpResponse = _ctx.HttpResponse;
-			queryGateVerifyBillingPublicResponse.Code = _ctx.StringValue("QueryGateVerifyBillingPublic.Code");
 			queryGateVerifyBillingPublicResponse.Message = _ctx.StringValue("QueryGateVerifyBillingPublic.Message");
 			queryGateVerifyBillingPublicResponse.RequestId = _ctx.StringValue("QueryGateVerifyBillingPublic.RequestId");
+			queryGateVerifyBillingPublicResponse.Code = _ctx.StringValue("QueryGateVerifyBillingPublic.Code");
 
 			QueryGateVerifyBillingPublicResponse.QueryGateVerifyBillingPublic_Data data = new QueryGateVerifyBillingPublicResponse.QueryGateVerifyBillingPublic_Data();
 			data.AmountSum = _ctx.StringValue("QueryGateVerifyBillingPublic.Data.AmountSum");
@@ -42,12 +42,12 @@ namespace Aliyun.Acs.Dypnsapi.Transform.V20170525
 			for (int i = 0; i < _ctx.Length("QueryGateVerifyBillingPublic.Data.SceneBillingList.Length"); i++) {
 				QueryGateVerifyBillingPublicResponse.QueryGateVerifyBillingPublic_Data.QueryGateVerifyBillingPublic_SceneBillingListItem sceneBillingListItem = new QueryGateVerifyBillingPublicResponse.QueryGateVerifyBillingPublic_Data.QueryGateVerifyBillingPublic_SceneBillingListItem();
 				sceneBillingListItem._Add = _ctx.StringValue("QueryGateVerifyBillingPublic.Data.SceneBillingList["+ i +"].Add");
-				sceneBillingListItem.SinglePrice = _ctx.StringValue("QueryGateVerifyBillingPublic.Data.SceneBillingList["+ i +"].SinglePrice");
-				sceneBillingListItem.Amount = _ctx.StringValue("QueryGateVerifyBillingPublic.Data.SceneBillingList["+ i +"].Amount");
-				sceneBillingListItem.ItemName = _ctx.StringValue("QueryGateVerifyBillingPublic.Data.SceneBillingList["+ i +"].ItemName");
-				sceneBillingListItem.SceneCode = _ctx.StringValue("QueryGateVerifyBillingPublic.Data.SceneBillingList["+ i +"].SceneCode");
-				sceneBillingListItem.AppName = _ctx.StringValue("QueryGateVerifyBillingPublic.Data.SceneBillingList["+ i +"].AppName");
 				sceneBillingListItem.SceneName = _ctx.StringValue("QueryGateVerifyBillingPublic.Data.SceneBillingList["+ i +"].SceneName");
+				sceneBillingListItem.Amount = _ctx.StringValue("QueryGateVerifyBillingPublic.Data.SceneBillingList["+ i +"].Amount");
+				sceneBillingListItem.SceneCode = _ctx.StringValue("QueryGateVerifyBillingPublic.Data.SceneBillingList["+ i +"].SceneCode");
+				sceneBillingListItem.ItemName = _ctx.StringValue("QueryGateVerifyBillingPublic.Data.SceneBillingList["+ i +"].ItemName");
+				sceneBillingListItem.SinglePrice = _ctx.StringValue("QueryGateVerifyBillingPublic.Data.SceneBillingList["+ i +"].SinglePrice");
+				sceneBillingListItem.AppName = _ctx.StringValue("QueryGateVerifyBillingPublic.Data.SceneBillingList["+ i +"].AppName");
 
 				data_sceneBillingList.Add(sceneBillingListItem);
 			}

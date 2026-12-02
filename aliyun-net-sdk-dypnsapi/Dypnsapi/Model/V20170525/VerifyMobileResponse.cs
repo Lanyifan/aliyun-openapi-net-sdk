@@ -25,25 +25,13 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 	public class VerifyMobileResponse : AcsResponse
 	{
 
-		private string code;
-
 		private string message;
 
 		private string requestId;
 
-		private VerifyMobile_GateVerifyResultDTO gateVerifyResultDTO;
+		private string code;
 
-		public string Code
-		{
-			get
-			{
-				return code;
-			}
-			set	
-			{
-				code = value;
-			}
-		}
+		private VerifyMobile_GateVerifyResultDTO gateVerifyResultDTO;
 
 		public string Message
 		{
@@ -66,6 +54,18 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 			set	
 			{
 				requestId = value;
+			}
+		}
+
+		public string Code
+		{
+			get
+			{
+				return code;
+			}
+			set	
+			{
+				code = value;
 			}
 		}
 

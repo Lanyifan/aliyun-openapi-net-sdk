@@ -30,7 +30,7 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
     public class VerifyPhoneWithTokenRequest : RpcAcsRequest<VerifyPhoneWithTokenResponse>
     {
         public VerifyPhoneWithTokenRequest()
-            : base("Dypnsapi", "2017-05-25", "VerifyPhoneWithToken", "dypnsapi", "openAPI")
+            : base("Dypnsapi", "2017-05-25", "VerifyPhoneWithToken", "PhoneNumberVerificationService", "openAPI")
         {
             if (this.GetType().GetProperty("ProductEndpointMap") != null && this.GetType().GetProperty("ProductEndpointType") != null)
             {

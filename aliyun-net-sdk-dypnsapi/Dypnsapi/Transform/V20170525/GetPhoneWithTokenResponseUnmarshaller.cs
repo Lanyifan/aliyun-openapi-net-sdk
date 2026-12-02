@@ -31,9 +31,9 @@ namespace Aliyun.Acs.Dypnsapi.Transform.V20170525
 			GetPhoneWithTokenResponse getPhoneWithTokenResponse = new GetPhoneWithTokenResponse();
 
 			getPhoneWithTokenResponse.HttpResponse = _ctx.HttpResponse;
-			getPhoneWithTokenResponse.Code = _ctx.StringValue("GetPhoneWithToken.Code");
 			getPhoneWithTokenResponse.Message = _ctx.StringValue("GetPhoneWithToken.Message");
 			getPhoneWithTokenResponse.RequestId = _ctx.StringValue("GetPhoneWithToken.RequestId");
+			getPhoneWithTokenResponse.Code = _ctx.StringValue("GetPhoneWithToken.Code");
 
 			GetPhoneWithTokenResponse.GetPhoneWithToken_Data data = new GetPhoneWithTokenResponse.GetPhoneWithToken_Data();
 			data.Mobile = _ctx.StringValue("GetPhoneWithToken.Data.Mobile");

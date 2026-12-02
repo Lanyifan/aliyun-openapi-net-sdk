@@ -33,6 +33,7 @@ namespace Aliyun.Acs.Dypnsapi.Transform.V20170525
 			checkSmsVerifyCodeResponse.HttpResponse = _ctx.HttpResponse;
 			checkSmsVerifyCodeResponse.AccessDeniedDetail = _ctx.StringValue("CheckSmsVerifyCode.AccessDeniedDetail");
 			checkSmsVerifyCodeResponse.Message = _ctx.StringValue("CheckSmsVerifyCode.Message");
+			checkSmsVerifyCodeResponse.RequestId = _ctx.StringValue("CheckSmsVerifyCode.RequestId");
 			checkSmsVerifyCodeResponse.Code = _ctx.StringValue("CheckSmsVerifyCode.Code");
 			checkSmsVerifyCodeResponse.Success = _ctx.BooleanValue("CheckSmsVerifyCode.Success");
 

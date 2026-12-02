@@ -30,7 +30,7 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
     public class GetAuthTokenRequest : RpcAcsRequest<GetAuthTokenResponse>
     {
         public GetAuthTokenRequest()
-            : base("Dypnsapi", "2017-05-25", "GetAuthToken", "dypnsapi", "openAPI")
+            : base("Dypnsapi", "2017-05-25", "GetAuthToken", "PhoneNumberVerificationService", "openAPI")
         {
             if (this.GetType().GetProperty("ProductEndpointMap") != null && this.GetType().GetProperty("ProductEndpointType") != null)
             {

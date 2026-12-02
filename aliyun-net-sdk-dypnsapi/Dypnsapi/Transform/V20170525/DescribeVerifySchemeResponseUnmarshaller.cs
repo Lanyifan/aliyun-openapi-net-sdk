@@ -31,9 +31,9 @@ namespace Aliyun.Acs.Dypnsapi.Transform.V20170525
 			DescribeVerifySchemeResponse describeVerifySchemeResponse = new DescribeVerifySchemeResponse();
 
 			describeVerifySchemeResponse.HttpResponse = _ctx.HttpResponse;
-			describeVerifySchemeResponse.Code = _ctx.StringValue("DescribeVerifyScheme.Code");
 			describeVerifySchemeResponse.Message = _ctx.StringValue("DescribeVerifyScheme.Message");
 			describeVerifySchemeResponse.RequestId = _ctx.StringValue("DescribeVerifyScheme.RequestId");
+			describeVerifySchemeResponse.Code = _ctx.StringValue("DescribeVerifyScheme.Code");
 
 			DescribeVerifySchemeResponse.DescribeVerifyScheme_SchemeQueryResultDTO schemeQueryResultDTO = new DescribeVerifySchemeResponse.DescribeVerifyScheme_SchemeQueryResultDTO();
 			schemeQueryResultDTO.AppEncryptInfo = _ctx.StringValue("DescribeVerifyScheme.SchemeQueryResultDTO.AppEncryptInfo");

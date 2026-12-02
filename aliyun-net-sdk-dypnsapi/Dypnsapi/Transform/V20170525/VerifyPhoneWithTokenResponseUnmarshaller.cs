@@ -31,9 +31,9 @@ namespace Aliyun.Acs.Dypnsapi.Transform.V20170525
 			VerifyPhoneWithTokenResponse verifyPhoneWithTokenResponse = new VerifyPhoneWithTokenResponse();
 
 			verifyPhoneWithTokenResponse.HttpResponse = _ctx.HttpResponse;
-			verifyPhoneWithTokenResponse.Code = _ctx.StringValue("VerifyPhoneWithToken.Code");
 			verifyPhoneWithTokenResponse.Message = _ctx.StringValue("VerifyPhoneWithToken.Message");
 			verifyPhoneWithTokenResponse.RequestId = _ctx.StringValue("VerifyPhoneWithToken.RequestId");
+			verifyPhoneWithTokenResponse.Code = _ctx.StringValue("VerifyPhoneWithToken.Code");
 
 			VerifyPhoneWithTokenResponse.VerifyPhoneWithToken_GateVerify gateVerify = new VerifyPhoneWithTokenResponse.VerifyPhoneWithToken_GateVerify();
 			gateVerify.VerifyResult = _ctx.StringValue("VerifyPhoneWithToken.GateVerify.VerifyResult");

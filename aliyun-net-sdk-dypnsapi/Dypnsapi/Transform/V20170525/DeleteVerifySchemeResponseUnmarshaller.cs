@@ -31,9 +31,9 @@ namespace Aliyun.Acs.Dypnsapi.Transform.V20170525
 			DeleteVerifySchemeResponse deleteVerifySchemeResponse = new DeleteVerifySchemeResponse();
 
 			deleteVerifySchemeResponse.HttpResponse = _ctx.HttpResponse;
-			deleteVerifySchemeResponse.Code = _ctx.StringValue("DeleteVerifyScheme.Code");
 			deleteVerifySchemeResponse.Message = _ctx.StringValue("DeleteVerifyScheme.Message");
 			deleteVerifySchemeResponse.RequestId = _ctx.StringValue("DeleteVerifyScheme.RequestId");
+			deleteVerifySchemeResponse.Code = _ctx.StringValue("DeleteVerifyScheme.Code");
 			deleteVerifySchemeResponse.Result = _ctx.BooleanValue("DeleteVerifyScheme.Result");
         
 			return deleteVerifySchemeResponse;

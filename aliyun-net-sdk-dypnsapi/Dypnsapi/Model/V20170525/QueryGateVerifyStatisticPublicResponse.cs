@@ -25,25 +25,13 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 	public class QueryGateVerifyStatisticPublicResponse : AcsResponse
 	{
 
-		private string code;
-
 		private string message;
 
 		private string requestId;
 
-		private QueryGateVerifyStatisticPublic_Data data;
+		private string code;
 
-		public string Code
-		{
-			get
-			{
-				return code;
-			}
-			set	
-			{
-				code = value;
-			}
-		}
+		private QueryGateVerifyStatisticPublic_Data data;
 
 		public string Message
 		{
@@ -69,6 +57,18 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 			}
 		}
 
+		public string Code
+		{
+			get
+			{
+				return code;
+			}
+			set	
+			{
+				code = value;
+			}
+		}
+
 		public QueryGateVerifyStatisticPublic_Data Data
 		{
 			get
@@ -84,15 +84,27 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 		public class QueryGateVerifyStatisticPublic_Data
 		{
 
+			private long? totalUnknown;
+
 			private long? totalFail;
 
 			private long? total;
 
 			private long? totalSuccess;
 
-			private long? totalUnknown;
-
 			private List<QueryGateVerifyStatisticPublic_DayStatisticItem> dayStatistic;
+
+			public long? TotalUnknown
+			{
+				get
+				{
+					return totalUnknown;
+				}
+				set	
+				{
+					totalUnknown = value;
+				}
+			}
 
 			public long? TotalFail
 			{
@@ -130,18 +142,6 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 				}
 			}
 
-			public long? TotalUnknown
-			{
-				get
-				{
-					return totalUnknown;
-				}
-				set	
-				{
-					totalUnknown = value;
-				}
-			}
-
 			public List<QueryGateVerifyStatisticPublic_DayStatisticItem> DayStatistic
 			{
 				get
@@ -157,13 +157,37 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 			public class QueryGateVerifyStatisticPublic_DayStatisticItem
 			{
 
+				private long? totalUnknown;
+
+				private long? totalFail;
+
 				private string statisticDateStr;
 
 				private long? totalSuccess;
 
-				private long? totalFail;
+				public long? TotalUnknown
+				{
+					get
+					{
+						return totalUnknown;
+					}
+					set	
+					{
+						totalUnknown = value;
+					}
+				}
 
-				private long? totalUnknown;
+				public long? TotalFail
+				{
+					get
+					{
+						return totalFail;
+					}
+					set	
+					{
+						totalFail = value;
+					}
+				}
 
 				public string StatisticDateStr
 				{
@@ -186,30 +210,6 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 					set	
 					{
 						totalSuccess = value;
-					}
-				}
-
-				public long? TotalFail
-				{
-					get
-					{
-						return totalFail;
-					}
-					set	
-					{
-						totalFail = value;
-					}
-				}
-
-				public long? TotalUnknown
-				{
-					get
-					{
-						return totalUnknown;
-					}
-					set	
-					{
-						totalUnknown = value;
 					}
 				}
 			}

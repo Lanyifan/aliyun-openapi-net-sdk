@@ -30,7 +30,7 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
     public class CheckSmsVerifyCodeRequest : RpcAcsRequest<CheckSmsVerifyCodeResponse>
     {
         public CheckSmsVerifyCodeRequest()
-            : base("Dypnsapi", "2017-05-25", "CheckSmsVerifyCode", "dypnsapi", "openAPI")
+            : base("Dypnsapi", "2017-05-25", "CheckSmsVerifyCode", "PhoneNumberVerificationService", "openAPI")
         {
             if (this.GetType().GetProperty("ProductEndpointMap") != null && this.GetType().GetProperty("ProductEndpointType") != null)
             {
@@ -42,17 +42,11 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 
 		private long? caseAuthPolicy;
 
-		private long? resourceOwnerId;
-
 		private string countryCode;
 
 		private string phoneNumber;
 
 		private string verifyCode;
-
-		private string resourceOwnerAccount;
-
-		private long? ownerId;
 
 		private string schemeName;
 
@@ -68,19 +62,6 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 			{
 				caseAuthPolicy = value;
 				DictionaryUtil.Add(QueryParameters, "CaseAuthPolicy", value.ToString());
-			}
-		}
-
-		public long? ResourceOwnerId
-		{
-			get
-			{
-				return resourceOwnerId;
-			}
-			set	
-			{
-				resourceOwnerId = value;
-				DictionaryUtil.Add(QueryParameters, "ResourceOwnerId", value.ToString());
 			}
 		}
 
@@ -120,32 +101,6 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 			{
 				verifyCode = value;
 				DictionaryUtil.Add(QueryParameters, "VerifyCode", value);
-			}
-		}
-
-		public string ResourceOwnerAccount
-		{
-			get
-			{
-				return resourceOwnerAccount;
-			}
-			set	
-			{
-				resourceOwnerAccount = value;
-				DictionaryUtil.Add(QueryParameters, "ResourceOwnerAccount", value);
-			}
-		}
-
-		public long? OwnerId
-		{
-			get
-			{
-				return ownerId;
-			}
-			set	
-			{
-				ownerId = value;
-				DictionaryUtil.Add(QueryParameters, "OwnerId", value.ToString());
 			}
 		}
 

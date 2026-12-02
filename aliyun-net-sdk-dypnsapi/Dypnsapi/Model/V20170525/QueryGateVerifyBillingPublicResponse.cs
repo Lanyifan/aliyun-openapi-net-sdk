@@ -25,25 +25,13 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 	public class QueryGateVerifyBillingPublicResponse : AcsResponse
 	{
 
-		private string code;
-
 		private string message;
 
 		private string requestId;
 
-		private QueryGateVerifyBillingPublic_Data data;
+		private string code;
 
-		public string Code
-		{
-			get
-			{
-				return code;
-			}
-			set	
-			{
-				code = value;
-			}
-		}
+		private QueryGateVerifyBillingPublic_Data data;
 
 		public string Message
 		{
@@ -66,6 +54,18 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 			set	
 			{
 				requestId = value;
+			}
+		}
+
+		public string Code
+		{
+			get
+			{
+				return code;
+			}
+			set	
+			{
+				code = value;
 			}
 		}
 
@@ -117,17 +117,17 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 
 				private string _add;
 
-				private string singlePrice;
+				private string sceneName;
 
 				private string amount;
 
-				private string itemName;
-
 				private string sceneCode;
 
-				private string appName;
+				private string itemName;
 
-				private string sceneName;
+				private string singlePrice;
+
+				private string appName;
 
 				public string _Add
 				{
@@ -141,15 +141,15 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 					}
 				}
 
-				public string SinglePrice
+				public string SceneName
 				{
 					get
 					{
-						return singlePrice;
+						return sceneName;
 					}
 					set	
 					{
-						singlePrice = value;
+						sceneName = value;
 					}
 				}
 
@@ -165,18 +165,6 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 					}
 				}
 
-				public string ItemName
-				{
-					get
-					{
-						return itemName;
-					}
-					set	
-					{
-						itemName = value;
-					}
-				}
-
 				public string SceneCode
 				{
 					get
@@ -189,6 +177,30 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 					}
 				}
 
+				public string ItemName
+				{
+					get
+					{
+						return itemName;
+					}
+					set	
+					{
+						itemName = value;
+					}
+				}
+
+				public string SinglePrice
+				{
+					get
+					{
+						return singlePrice;
+					}
+					set	
+					{
+						singlePrice = value;
+					}
+				}
+
 				public string AppName
 				{
 					get
@@ -198,18 +210,6 @@ namespace Aliyun.Acs.Dypnsapi.Model.V20170525
 					set	
 					{
 						appName = value;
-					}
-				}
-
-				public string SceneName
-				{
-					get
-					{
-						return sceneName;
-					}
-					set	
-					{
-						sceneName = value;
 					}
 				}
 			}

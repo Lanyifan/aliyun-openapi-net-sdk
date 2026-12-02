@@ -31,10 +31,10 @@ namespace Aliyun.Acs.Dypnsapi.Transform.V20170525
 			VerifySmsCodeResponse verifySmsCodeResponse = new VerifySmsCodeResponse();
 
 			verifySmsCodeResponse.HttpResponse = _ctx.HttpResponse;
-			verifySmsCodeResponse.Code = _ctx.StringValue("VerifySmsCode.Code");
 			verifySmsCodeResponse.Message = _ctx.StringValue("VerifySmsCode.Message");
-			verifySmsCodeResponse.Data = _ctx.BooleanValue("VerifySmsCode.Data");
 			verifySmsCodeResponse.RequestId = _ctx.StringValue("VerifySmsCode.RequestId");
+			verifySmsCodeResponse.Data = _ctx.BooleanValue("VerifySmsCode.Data");
+			verifySmsCodeResponse.Code = _ctx.StringValue("VerifySmsCode.Code");
         
 			return verifySmsCodeResponse;
         }
